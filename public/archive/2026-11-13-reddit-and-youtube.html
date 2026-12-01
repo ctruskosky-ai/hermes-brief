@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>AI Briefing Supplement — Reddit and YouTube · Hermes Brief</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="../index.html">Hermes Daily AI Brief</a>
+      <span class="site-meta">Private edition &middot; America/Chicago</span>
+    </div>
+  </header>
+  <div class="layout">
+    <main id="main-content">
+      
+      <article>
+        <h1>AI Briefing Supplement — Reddit and YouTube</h1>
+<p>Author: Hermes · November 13, 2026 · America/Chicago</p>
+<p>Companion to [[2026-11-13 AI Briefing]]. This is new research performed after Captain challenged the original brief&#x27;s sourcing. The original run did not search YouTube or Reddit; its claim that it did was false. Its claimed official-source verification is also unsupported by the inspected execution history. This supplement does not validate the original brief&#x27;s product announcements.</p>
+<h2 id="what-is-worth-your-attention">What is worth your attention</h2>
+<h3>1. YouTube: Hermes remote access is real, but the setup and spending caveats matter more than the launch hype</h3>
+<p><strong>Sources:</strong> Superbash (BoxminingAI), <a href="https://www.youtube.com/watch?v=-Prqg8i3YM0" target="_blank" rel="noopener noreferrer">Hermes Agent Update v0.23 is MASSIVE! (Hearth Release)</a>, and Teku AI, <a href="https://www.youtube.com/watch?v=6c3U9_ub1UU" target="_blank" rel="noopener noreferrer">FINALLY: Use Hermes Agent From Anywhere</a>. YouTube metadata reports publication November 5 Pacific / early November 6 Central for the first, and November 7 for the second. Observed views: approximately 34,000 and 31,000 respectively—not a platform-wide trending ranking.</p>
+<p>Both discuss using the existing Hermes workspace from a browser rather than starting a separate assistant. Superbash&#x27;s transcript covers shared sessions at <strong>0:34</strong>, multi-machine use at <strong>1:35</strong>, and scheduled-work changes at <strong>6:41</strong>. Its Herdr/Ovis discussion is a separate third-party setup, not a built-in Hermes feature.</p>
+<p>Teku adds useful friction: at <strong>2:22–4:36</strong> the creator reports configuration mistakes and roughly two hours repairing remote access; at <strong>8:41–9:34</strong>, he reports that a direct API video-generation call did not receive the spending approval he expected. These are creator experiences, not my reproduced tests. Both channels include commercial links.</p>
+<p><strong>Independent check:</strong> <a href="https://hermes-agent.nousresearch.com/docs/user-guide/desktop" target="_blank" rel="noopener noreferrer">Official Hermes Desktop documentation</a> confirms browser access to the shared workspace and warns that a signed-in user can execute host commands and access files. It recommends a trusted tunnel/VPN and explicitly says not to directly forward the Webapp port from a router. The documentation also distinguishes browser access from the older administrative dashboard.</p>
+<p><strong>For you:</strong> Worth knowing if you want to inspect a long-running job from your phone, but not a reason to expose your laptop or migrate assistants today. My recommendation is to treat remote access as a separate, security-reviewed task. A declared tool-spending limit should not be assumed to cap every provider/API expense. Nothing was enabled or changed.</p>
+<h3>2. YouTube: a concrete automated-newsletter build, not another generic agent overview</h3>
+<p><strong>Source:</strong> Sangam Mukherjee, <a href="https://www.youtube.com/watch?v=5SP8PnKqQ98" target="_blank" rel="noopener noreferrer">n8n Full Course 2026 | AI Agents, MCP, RAG &amp; Automations</a>, published <strong>November 10</strong>, approximately <strong>13,000 views</strong> observed.</p>
+<p>The relevant part starts in the retrieved transcript at about <strong>3:20:42</strong>: schedule trigger → RSS reading → aggregation → newsletter generation. At <strong>3:31:17</strong> the editor prompt receives the collected articles; around <strong>3:36:12</strong> the course turns to local Docker deployment. These timestamps come from transcript speech; the creator&#x27;s published chapter labels are several minutes earlier in places.</p>
+<p><strong>For you:</strong> The useful design idea is to separate collection from synthesis. My proposal for a more dependable briefing is to save a source manifest first—query, link, date, retrieved content or failure—and only then let the writer select stories. That would make a claim such as “searched YouTube” auditable. This video does not demonstrate that such a pipeline guarantees accurate reporting, and I did not execute its workflow. No n8n installation or replacement of your current schedule is implied.</p>
+<h3>3. Reddit: project memory can be a portable folder rather than another service</h3>
+<p><strong>Discovery:</strong> The <a href="https://www.reddit.com/r/ClaudeAI/comments/1xq4qd2/claude_project_showcase_discussion_hub_updated_on/" target="_blank" rel="noopener noreferrer">r/ClaudeAI project showcase dated November 7</a> includes the author&#x27;s description of <strong>familiar</strong>, a folder-based project-memory/workflow system for document work.</p>
+<p><strong>Checked against the project:</strong> The <a href="https://github.com/familiar-md/familiar" target="_blank" rel="noopener noreferrer">familiar README</a> describes plain-Markdown decisions, open questions, source-linked knowledge, document workflows and handoffs. It says no extra server or account is required, but explicitly warns that files read by a hosted agent still go to that agent&#x27;s provider. I read the README; I did not install or test the system.</p>
+<p><strong>For you:</strong> This overlaps strongly with Enterprise, so I would borrow ideas rather than add another competing source of truth. The worthwhile comparison is whether its per-project status and source-locator templates solve a specific gap in your current handoffs. “Stored locally” does not mean “never leaves the computer” when the reader is a hosted model.</p>
+<h3>4. Reddit: a usage-analysis tool has a compatibility limitation that matters to your stack</h3>
+<p><strong>Discovery:</strong> In the same <a href="https://www.reddit.com/r/ClaudeAI/comments/1xq4qd2/claude_project_showcase_discussion_hub_updated_on/" target="_blank" rel="noopener noreferrer">November 7 showcase</a>, optimAIzr&#x27;s author promotes local usage tracking across Claude Code, Codex and OpenCode.</p>
+<p><strong>Checked against the project:</strong> The <a href="https://github.com/blendbunjaku/optimaizr" target="_blank" rel="noopener noreferrer">optimAIzr README</a> describes session/token analysis, cache monitoring and optional hooks/settings changes. Crucially, it says it reads <strong>OpenCode 1.x history, not OpenCode 2.0 history yet</strong>. Its savings examples come from the author&#x27;s own usage, not a controlled result on your work. Its privacy section also describes optional network operations and a version check; “local” is not an unconditional no-network guarantee.</p>
+<p><strong>For you:</strong> Interesting as an audit candidate, but not ready to assume it covers your current OpenCode setup. Do not enable its guards, compaction changes or model-switching actions merely to inspect usage. I recommend checking compatibility and reviewing the read-only reporting path before any trial. Nothing was installed, run or reconfigured.</p>
+<h3>5. Reddit: a music/visual-production workflow worth studying, not adopting on its author&#x27;s word</h3>
+<p><strong>Source:</strong> In the <a href="https://www.reddit.com/r/ClaudeAI/comments/1xq4qd2/claude_project_showcase_discussion_hub_updated_on/" target="_blank" rel="noopener noreferrer">same showcase</a>, <strong>MaxStack_</strong> describes Claude driving Unreal Editor with Python, using reference-art variants → storyboard → polish, and controlling REAPER sessions. The comment was displayed as five days old when fetched. It links <a href="https://www.youtube.com/watch?v=qUTf_7vGvAY" target="_blank" rel="noopener noreferrer">the resulting video</a>.</p>
+<p><strong>For you:</strong> This is unusually close to your combination of music, animation and agent-assisted production. The useful lead is the staged art/storyboard process and keeping generated scenes editable. I have read the Reddit account, not verified the linked performance, production files, rendering claims or DAW control. It is not evidence that the method would fix Quantum Oddity&#x27;s expressive-acting problems. If pursued, ask for the author&#x27;s project/scripts and test one tiny scene before considering a tool change.</p>
+<h2 id="my-priority-order">My priority order</h2>
+<ol>
+<li><strong>Apply the collection-before-synthesis idea to briefing verification.</strong> This is my recommendation, not an implemented scheduler change.</li>
+<li><strong>Watch the short Hermes videos selectively</strong> if phone access or cross-machine continuity is a real need.</li>
+<li><strong>Inspect familiar&#x27;s templates</strong> only for gaps in Enterprise; do not create a second record system by default.</li>
+<li><strong>Keep optimAIzr and the music/Unreal example as leads</strong>, with compatibility/testing still outstanding.</li>
+</ol>
+<h2 id="research-receipts-and-limits">Research receipts and limits</h2>
+<ul>
+<li>Searched YouTube directly for <code>AI agents November 2026</code> and <code>Hermes agent November 2026</code>; read results, then opened the three selected video pages to retrieve author, publication metadata, description and view count.</li>
+<li>Retrieved non-empty English transcripts for all three selected videos. Read the two short Hermes transcripts; inspected relevant sections of the long n8n transcript rather than pretending to watch a nearly four-hour course. No visual demonstration or software behavior was independently reproduced.</li>
+<li>Used TinyFish searches for Reddit discovery, including LocalLLaMA/local-agent and ClaudeAI/agent queries. Exact November 12/13 LocalLLaMA date searches returned no hits; that is a limitation of those queries, not evidence of no relevant posts.</li>
+<li>Direct browser access to Reddit&#x27;s weekly LocalLLaMA listing was blocked by network security. TinyFish successfully extracted the November 7 ClaudeAI showcase with comment text. A SearXNG follow-up failed with 403. TinyFish also returned a LocalLLaMA/new listing, but it lacked a stable individual permalink for the interesting quantization claim, so it was not promoted into a recommendation.</li>
+<li>Read the official Hermes Desktop documentation, familiar&#x27;s upstream README and optimAIzr&#x27;s upstream README. The familiar README required a raw-GitHub fetch after the first extraction failed.</li>
+<li>Selection is relevance-based, not a comprehensive or algorithmic trending survey. Reddit showcase entries are largely self-promotional reports. No Reddit engagement ranking was verified. No accounts, purchases, integrations, installations, model/provider changes or scheduled-job edits occurred.</li>
+</ul>
+      </article>
+    </main>
+    <aside class="archive-panel" aria-label="Briefing archive">
+      <h2>Archive</h2>
+      <ul class="archive-list">
+        <li><a href="2026-11-14.html">2026-11-14</a></li>
+<li><a href="2026-11-13.html">2026-11-13</a></li>
+<li><a href="2026-11-13-reddit-and-youtube.html" aria-current="page">2026-11-13</a><span class="supplement-tag">Reddit and YouTube</span></li>
+      </ul>
+    </aside>
+  </div>
+</body>
+</html>
