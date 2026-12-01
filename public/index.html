@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>AI Briefing — November 14, 2026 · Hermes Brief</title>
+  <title>AI Briefing — November 30, 2026 · Hermes Brief</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,33 +16,46 @@
   </header>
   <div class="layout">
     <main id="main-content">
-      <div class="status-banner" role="status"><strong>Latest scheduled check (2026-11-30) was paused</strong>Calendar authorization needed renewal before checking your work-block rotation. Showing the most recent completed briefing (2026-11-14) below.</div>
+      
       <article>
-        <h1>AI Briefing — November 14, 2026</h1>
-<p>Author: Hermes · America/Chicago · Prepared after 10 AM CST, later than the requested 7 AM.</p>
-<div class="takeaway-box"><p><strong>Top takeaway:</strong> Check Codex’s actual allowance before a long job, and remember that using a banked reset changes your weekly reset date—not just the remaining balance.</p></div>
-<h2 id="1-codex-allowance-complaints-measure-your-account-before-changing-anything">1. Codex allowance complaints: measure your account before changing anything</h2>
-<p>A r/codex thread published November 13 UTC (November 12 Central) includes two users reporting unexpectedly large allowance drops during short tasks. Other commenters disagree about the overall value. These are anecdotes, not evidence that OpenAI changed Captain’s plan; reliable vote counts were unavailable in the extracted page, so this is not presented as a popularity ranking.</p>
-<p><strong>Action:</strong> Record <code>/status</code>, model, reasoning level and starting allowance before one bounded task, then compare afterward. OpenAI’s current guidance confirms that complexity, context, reasoning, speed and tools affect consumption. Check the exhausted allowance and reset time rather than buying capacity or changing settings on Reddit’s advice.</p>
-<p>Sources: <a href="https://www.reddit.com/r/codex/comments/1xuuyxt/i_know_we_just_got_a_banked_reset_but_what/" target="_blank" rel="noopener noreferrer">Original Reddit discussion</a> · <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener noreferrer">OpenAI’s usage guidance</a>.</p>
-<h2 id="2-banked-resets-have-a-scheduling-consequence">2. Banked resets have a scheduling consequence</h2>
-<p>OpenAI’s current help page says a full banked reset refreshes both the five-hour and weekly Codex windows <strong>and changes the weekly reset date</strong>. Referral rewards and eligibility vary; the existence of a Reddit discussion does not establish that Captain has a reset available.</p>
-<p><strong>Action:</strong> If your account offers one, compare its benefit with the next scheduled reset before redeeming it. Afterward, read Settings → Usage for the new time. This is a verified practical clarification, not a claim of a new November 14 feature or a recommendation to change subscriptions.</p>
-<p>Source: <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener noreferrer">OpenAI: banked resets and usage limits</a>.</p>
-<h2 id="3-a-concrete-gemini-experiment-not-another-launch-summary">3. A concrete Gemini experiment—not another launch summary</h2>
-<p>In a retrieved English YouTube transcript, at <strong>6:17–7:27</strong>, the creator describes giving Hydrogen a fictional board deck and spreadsheet with planted discrepancies. He reports finding the intended mistakes plus a rounding error. I read the transcript, but could not retrieve the video page to verify publication date, engagement or visual results; treat this as an undated workflow lead, not fresh or popular news.</p>
-<p><strong>Action:</strong> Try the underlying test with disposable, non-private files: plant known errors, request slide/cell references, and check every answer. Google’s November 12 announcement, updated November 13, confirms Hydrogen’s availability in Gemini and AI Studio. It does not independently validate this creator’s results. This adds a specific evaluation to yesterday’s generic suggestion without repeating performance claims.</p>
-<p>Sources: <a href="https://www.youtube.com/watch?v=yvq3lEyWdE8&amp;t=377s" target="_blank" rel="noopener noreferrer">Original video, relevant section</a> · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener noreferrer">Google’s announcement</a>.</p>
+        <h1>AI Briefing — November 30, 2026</h1>
+<div class="takeaway-box"><p><strong>Top takeaway:</strong> Google&#x27;s Antigravity terms now name OpenCode as an unsupported connector, while Codex, GLM and open voice models all shipped updates you can try.</p></div>
+<p><em>Off day confirmed by a live primary-calendar read: no events, next &quot;Work — Hodge&quot; block starts December 2. This morning&#x27;s blocked note came from a revoked <code>hermes-google</code> token; the Composio calendar connection works.</em></p>
+<h2 id="1-antigravity-s-terms-name-opencode-and-google-promises-a-fix-on-december-2">1. Antigravity&#x27;s terms name OpenCode, and Google promises a fix on December 2</h2>
+<p>Google&#x27;s Antigravity Additional Terms forbid using the service with &quot;products not provided by us,&quot; and the FAQ names Claude Code, OpenClaw and OpenCode directly. Flavio Copes collected the terms, the enforcement stories and Google&#x27;s November 30 reply.</p>
+<p><strong>Why it matters:</strong> You run OpenCode and hold an Antigravity account. Do not point OpenCode, Pi or a proxy shim at an Antigravity OAuth token — Google calls that a breach and may suspend the Antigravity and Gemini CLI accounts. Use a Gemini API key from AI Studio instead, and keep subscription use inside the Antigravity app, IDE or <code>agy</code> CLI. Google says a violation should stop only that service, not your whole account, and that a December 2 change is &quot;the first step.&quot;</p>
+<p>Original: <a href="https://flaviocopes.com/google-ai-account-bans/" target="_blank" rel="noopener noreferrer">Google Antigravity and Gemini Neon: what gets accounts banned</a></p>
+<h2 id="2-codex-cli-0-172-0-adds-argument-completion-and-per-tool-approvals">2. Codex CLI 0.172.0 adds argument completion and per-tool approvals</h2>
+<p>The November 24 release adds Tab completion for slash-command arguments, per-tool approval reviewers in <code>config.toml</code>, lazy startup for stdio MCP servers, and a fix so <code>codex exec resume</code> restores sandbox permissions, the working directory and workspace roots.</p>
+<p><strong>Why it matters:</strong> The resume fix is the important one if you script Codex: a resumed run should no longer lose its sandbox boundary or land in the wrong folder.</p>
+<p>Original: <a href="https://developers.openai.com/codex/changelog" target="_blank" rel="noopener noreferrer">ChatGPT &amp; Codex changelog</a></p>
+<h2 id="3-glm-5-4-loops-its-own-layers-and-joins-the-coding-plan">3. GLM-5.4 loops its own layers and joins the Coding Plan</h2>
+<p>Z.ai&#x27;s November 23 model runs 28 layers of the GLM-5 base twice instead of adding parameters, and claims 2T–3T-parameter-class results from a 750B model.</p>
+<p><strong>Why it matters:</strong> GLM is your standing lead, and 5.4 is already in the Coding Plan with vision and a larger weekly quota. Caveats: the API is &quot;coming soon,&quot; so anything wired to the API still gets 5.3, and Z.ai admits the model can get stuck in long thinking loops.</p>
+<p>Original: <a href="https://z.ai/blog/glm-5.4" target="_blank" rel="noopener noreferrer">GLM-5.4: Toward Generalized Coding</a></p>
+<h2 id="4-for-diagrams-and-posters-ask-for-code-instead-of-a-picture">4. For diagrams and posters, ask for code instead of a picture</h2>
+<p>Simon Willison (November 28) argues frontier text models now beat dedicated image models for diagrams, posters and UI mockups, because the output is code you can edit. His Gemini 4 Neon test produced an SVG poster with correct researched figures and editable text.</p>
+<p><strong>Why it matters:</strong> Figures, handouts and slides get a real editing path — ask for an SVG, then fix wording or a label directly. Bitmap models still win for photorealism.</p>
+<p>Original: <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener noreferrer">Code-driven AI illustrations</a></p>
+<h2 id="5-an-open-voice-model-that-laughs-and-sighs-on-one-24-gb-gpu">5. An open voice model that laughs and sighs on one 24 GB GPU</h2>
+<p>Sophon-Realtime v1 is an Apache-2.0 full-duplex voice family. The 4B build runs on one 24 GB GPU or a 16 GB Mac, answers in about 0.2–0.4 s, clones a voice from a 3–10 s clip, and writes sound tags so the voice laughs or sighs instead of reading them aloud. A SillyTavern plugin and a free hosted trial are included.</p>
+<p><strong>Why it matters:</strong> It is the quickest path to expressive character voice without new hardware — use the demo phone number or Hugging Face Space first. Limits: the 4B build is weak on knowledge (VoiceBench 62.4 versus 82.8), has no tool calling, and its benchmarks are self-reported.</p>
+<p>Original: <a href="https://github.com/adventists-ai/sophon-realtime" target="_blank" rel="noopener noreferrer">adventists-ai/sophon-realtime</a></p>
+<h2 id="6-a-cheap-check-on-an-agent-s-own-review">6. A cheap check on an agent&#x27;s own review</h2>
+<p>Jonathan Nannen describes &quot;cold reads&quot;: give a diff and codebase to an empty agent and ask it to describe the change, then have a judge compare that description with the full change. Anything below an A is not eligible for automatic merge.</p>
+<p><strong>Why it matters:</strong> It catches the gap between &quot;tests pass&quot; and &quot;this does what was asked,&quot; cheaply, before you accept an agent&#x27;s summary.</p>
+<p>Original: <a href="https://jonathannen.com/cold-cases/" target="_blank" rel="noopener noreferrer">Cold reads for agentic review</a></p>
 <h2 id="best-thing-to-try">Best thing to try</h2>
-<p>Run the planted-error deck/spreadsheet test. Success means correct source locations and corrections—not a confident summary.</p>
+<p>Check how OpenCode reaches Gemini. If it uses an Antigravity OAuth token, switch to a Gemini API key from AI Studio, so a breach cannot reach your main Google account.</p>
 <h2 id="source-coverage-and-access">Source coverage and access</h2>
-<p>Live Calendar confirms an off day: no event intersects November 14, between confirmed Work — Hodge blocks ending November 12 and starting November 16. AgentMail returned no messages newer than yesterday’s already-covered editions; other newsletter deliveries remain unverified. Read yesterday’s brief and supplement to deduplicate. Searched YouTube and Reddit; read one video transcript, the Reddit thread, and official OpenAI/Google pages. Video metadata and Codex changelog extraction failed; yesterday’s specific release-note claims remain unaudited. No engagement ranking was verified. No installs, purchases, configuration changes, messages or account changes were made.</p>
+<p>Newsletters read in full: TLDR AI, TLDR and The Rundown AI (all November 30); nothing else arrived after November 27 (weekend gap). Official pages read directly: Z.ai&#x27;s GLM-5.4 post, the Codex changelog, the Sophon repository, Simon Willison&#x27;s post and Flavio Copes&#x27; analysis. Reddit: one LocalLLaMA thread seen, a CPU-only speed claim left out as unverified. YouTube: recent matches were from November 13–20 and already covered. Cryptography and lawsuit stories were excluded. Deduplicated against November 29. No installs, purchases, messages or configuration changes.</p>
       </article>
     </main>
     <aside class="archive-panel" aria-label="Briefing archive">
       <h2>Archive</h2>
       <ul class="archive-list">
-        <li><a href="archive/2026-11-14.html">2026-11-14</a></li>
+        <li><a href="archive/2026-11-30.html">2026-11-30</a></li>
+<li><a href="archive/2026-11-14.html">2026-11-14</a></li>
 <li><a href="archive/2026-11-13.html">2026-11-13</a></li>
 <li><a href="archive/2026-11-13-reddit-and-youtube.html">2026-11-13</a><span class="supplement-tag">Reddit and YouTube</span></li>
       </ul>
